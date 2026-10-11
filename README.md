@@ -2,7 +2,7 @@
 
 Personal portfolio site for me. Covers experience, projects, security practice, CTF profiles, speaking, skills, and certifications.
 
-**Live site:** https://ateebali.netlify.app/
+**Live site:** https://ateebali.vercel.app/
 
 ## Project structure
 
