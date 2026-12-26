@@ -78,23 +78,6 @@
     timelineList.appendChild(li);
   });
 
-  /* ---------- Projects ---------- */
-  const projectGrid = document.getElementById("projectGrid");
-  PROJECTS.forEach((p) => {
-    const card = document.createElement("article");
-    card.className = "project-card reveal" + (p.featured ? " featured" : "");
-    card.innerHTML = `
-      <p class="project-date">${p.date}</p>
-      <h3 class="project-name">${p.name}</h3>
-      <p class="project-desc">${p.description}</p>
-      ${p.security_angle ? `<p class="project-angle">${p.security_angle}</p>` : ""}
-      <div class="project-tech">
-        ${p.tech.map((t) => `<span class="tech-tag">${t}</span>`).join("")}
-      </div>
-    `;
-    projectGrid.appendChild(card);
-  });
-
   /* ---------- Security practice tabs ---------- */
   const tabsEl = document.getElementById("practiceTabs");
   const panelsEl = document.getElementById("practicePanels");
